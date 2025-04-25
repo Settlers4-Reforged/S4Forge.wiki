@@ -20,7 +20,7 @@ An example manifest looks like this:
   "embedded": true
 }
 ```
-> See the Forge [SDK](https://github.com/Settlers4-Reforged/S4Forge.SDK) for further documentation on manifests
+> See the Forge [SDK](https://github.com/Settlers4-Reforged/S4Forge.SDK) for further documentation on manifests and how to use the SDK to automatically create and update manifests
 
 
 
