@@ -7,26 +7,16 @@ A module is described by a `manifest.json` file.
 An example manifest looks like this:
 ```json
 {
-  "name": "UX-Engine",
-  "id": "UXEngine",
+  "name": "Debug Menu",
+  "id": "debug-menu",
   "assets": {
-    "uri": "https://uri.com/to/your/assets/"
+    "uri": "Url to download release output assets, e.g. github release url"
   },
-  "clearResidualFiles": false,
+  "clearResidualFiles": true,
   "version": "1.0.0",
-  "type": "Engine",
-  "relationships": [
-    {
-      "id": "Forge",
-      "optional": false,
-      "manifest": "",
-      "compatibility": {
-        "minimum": "1.*",
-        "verified": "1.1.0",
-        "maximum": "2.0.0"
-      }
-    }
-  ],
+  "type": "plugin",
+  "entryPoint": "DebugPlugin.dll",
+  "relationships": [],
   "embedded": true
 }
 ```
