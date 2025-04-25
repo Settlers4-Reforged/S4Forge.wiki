@@ -4,6 +4,7 @@ A module is, in a broader sense, just a collection of smaller or larger fixes/fe
 To create a module that Forge can load, create a uniquely named folder in `plugins/Modules/` of your Settlers 4 installation.
 That folder is the home of your module.
 A module is described by a `manifest.json` file.
+
 An example manifest looks like this:
 ```json
 {
