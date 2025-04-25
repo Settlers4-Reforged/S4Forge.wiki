@@ -7,7 +7,7 @@ A basic example on how to define a module looks like this:
 using Forge.Module;
 using DryIoc;
 
-public class MyModule : IForgeModule {
+public class MyModule : IModule {
   public string Name { get; } = "MyModule"
 
   public void Initialize(Container injector) {
